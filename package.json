@@ -44,19 +44,19 @@
     "@types/node": "^22.10.2",
     "@types/react": "^18.3.17",
     "@types/react-dom": "^18.3.5",
-    "@types/vscode": "^1.140.0",
+    "@types/vscode": "^1.150.0",
     "@vitejs/plugin-react": "^4.3.4",
-    "@vscode/vsce": "^4.0.0",
+    "@vscode/vsce": "^4.1.1",
     "ajv": "^8.20.0",
     "concurrently": "^9.1.0",
     "esbuild": "^0.28.2",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.2",
     "vite": "^6.0.5",
     "vitest": "^3.2.4",
-    "zustand": "^5.0.16"
+    "zustand": "^5.1.0"
   },
   "main": "dist-electron/main.cjs",
   "allowScripts": {
