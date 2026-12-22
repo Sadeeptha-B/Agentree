@@ -1,3 +1,6 @@
+Now archived. It is often easier to just ask the agent the progression of thought over visualizing the steps and building context again, since the chats can go on tangents, and reconstructing the 
+exact context you need for your task can be difficult. Just ask your agent instead. 
+
 <p align="center">
   <img src="assets/logo-256.png" alt="Agentree" width="96" height="96">
 </p>
